@@ -12,3 +12,7 @@ updates:
     groups:
       python-deps:
         patterns: ["*"]
+      # groups apply to version updates only unless told otherwise, so security fixes need their own
+      python-security:
+        applies-to: security-updates
+        patterns: ["*"]

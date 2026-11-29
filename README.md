@@ -63,9 +63,9 @@ Join the conversation in the [GitHub Discussions](https://github.com/CosciaLab/o
 
 ## Citation
 
-Please cite the [BioArxiv](https://www.biorxiv.org/content/10.1101/2025.07.13.662099v1):
+Please cite:
 
->Nimo, J., Fritzsche, S., Valdes, D. S., Trinh, M., Pentimalli, T., Schallenberg, S., Klauschen, F., Herse, F., Florian, S., Rajewsky, N., & Coscia, F. (2025). OpenDVP: An experimental and computational framework for community-empowered deep visual proteomics [Preprint]. bioRxiv. https://doi.org/10.1101/2025.07.13.662099
+Nimo, J., Fritzsche, S., Valdes, D.S. et al. OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics. Nat Methods 23, 2250–2262 (2026). https://doi.org/10.1038/s41592-026-03262-z
 
 ## Motivation
 
